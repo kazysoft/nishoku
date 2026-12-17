@@ -6,6 +6,10 @@ lang: en
 
 Nishoku is a logic puzzle for iPhone. You fill each cell with vermilion ● or indigo ○.
 
+<p>Play the Intro puzzles as often as you like, plus three more puzzles a day for free. No ads.</p>
+<p><a href="https://apps.apple.com/app/id6840552148">Get Nishoku: Two-Color Logic</a></p>
+
+
 [日本語](../) ・ [Privacy Policy](privacy/)
 
 ## Frequently asked questions
